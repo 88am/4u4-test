@@ -2,7 +2,7 @@
 
 _Change the name of the idea or ask Robo Agent to automatically draft the project!_
 
-**Date:** December 7, 2026 13:11
+**Date:** December 7, 2026 13:13
 
 <a id="toc"></a>
 ## Table of Contents
@@ -25,6 +25,7 @@ _Change the name of the idea or ask Robo Agent to automatically draft the projec
 mindmap
   root(("Design your future"))
     ["EPIC-1 New Child"]
+      ("task1")
     ["EPIC-2 New Child"]
 ```
 
@@ -40,7 +41,7 @@ flowchart LR
 
     Root["🚀 <b>Design your future</b><br/>#PRO-1"]:::primary
 
-    E_1["<b>#EPIC-1: New Child</b><br/>0 Tasks • 0h • 🔴 To Do"]:::todo
+    E_1["<b>#EPIC-1: New Child</b><br/>1 Tasks • 0h • 🔴 To Do"]:::todo
     Root --> E_1
     E_2["<b>#EPIC-2: New Child</b><br/>0 Tasks • 0h • 🔴 To Do"]:::todo
     Root --> E_2
@@ -52,6 +53,11 @@ flowchart LR
 
 <a id="new-child"></a>
 🔴 [![#EPIC-1](https://img.shields.io/badge/EPIC-1-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-1") **New Child** &nbsp;<sup>[↑](#toc)</sup>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/red-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-1](https://img.shields.io/badge/TASK-1-3b82f6)](https://github.com/88am/4u4-test/issues/1) **task1**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ _task_  
+
 
 <a id="new-item"></a>
 🔴 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-6") **New Item** &nbsp;<sup>[↑](#toc)</sup>
