@@ -11,7 +11,21 @@
         "label": "Design your future",
         "description": "Change the name of the idea or ask Robo Agent to automatically draft the project!",
         "githubUrl": "https://github.com/4u4-us",
-        "projectKey": "#PRO-1"
+        "projectKey": "#PRO-1",
+        "panelData": {
+          "what": [],
+          "when": "2026-12-18T23:00:00.000Z",
+          "assigneeId": "unassigned"
+        },
+        "dna": {
+          "problem": "my-problem",
+          "solution": "my-solution\n",
+          "targetAudience": "every1",
+          "marketLandscape": "myself",
+          "businessModel": "big-revenue",
+          "gtmStrategy": "overtake-all",
+          "team": "CEO, board, rest"
+        }
       },
       "measured": {
         "width": 596,
@@ -29,13 +43,27 @@
         "label": "New Child",
         "subtitle": "Sub-category",
         "description": "",
-        "cards": [],
-        "isCollapsed": true,
+        "cards": [
+          {
+            "id": "9009ac88-b6c8-4619-84d8-a6eea52224d8",
+            "title": "task1",
+            "description": "task",
+            "status": 1,
+            "taskKey": "#TASK-1",
+            "panelData": {
+              "what": [],
+              "when": "",
+              "assigneeId": "unassigned"
+            },
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
+          }
+        ],
+        "isCollapsed": false,
         "epicKey": "#EPIC-1"
       },
       "measured": {
         "width": 350,
-        "height": 142
+        "height": 220
       }
     },
     {
