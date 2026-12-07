@@ -2,13 +2,13 @@
 
 _Change the name of the idea or ask Robo Agent to automatically draft the project!_
 
-**Date:** December 7, 2026 15:07
+**Date:** December 7, 2026 15:08
 
 <a id="toc"></a>
 ## Table of Contents
 
-🔴 [![#EPIC-1](https://img.shields.io/badge/EPIC-1-8b5cf6)](#head1) [head1](#head1)  
-&nbsp;&nbsp;&nbsp;&nbsp;🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](#head2) [head2](#head2)  
+🔴 [![#EPIC-1](https://img.shields.io/badge/EPIC-1-8b5cf6)](#task1-head2) [task1-head2](#task1-head2)  
+&nbsp;&nbsp;&nbsp;&nbsp;🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](#task3-head2) [task3-head2](#task3-head2)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🔴 [![#EPIC-7](https://img.shields.io/badge/EPIC-7-8b5cf6)](#new-item) [New Item](#new-item)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🟡 [![#EPIC-9](https://img.shields.io/badge/EPIC-9-8b5cf6)](#new-item) [New Item](#new-item)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🟡 [![#EPIC-8](https://img.shields.io/badge/EPIC-8-8b5cf6)](#test1) [test1](#test1)  
@@ -23,8 +23,8 @@ _Change the name of the idea or ask Robo Agent to automatically draft the projec
 ```mermaid
 mindmap
   root(("Design your future"))
-    ["EPIC-1 head1"]
-      ("task1")
+    ["EPIC-1 task1-head2"]
+      ("task1-head2")
     ["EPIC-2 New Child"]
 ```
 
@@ -40,7 +40,7 @@ flowchart LR
 
     Root["🚀 <b>Design your future</b><br/>#PRO-1"]:::primary
 
-    E_1["<b>#EPIC-1: head1</b><br/>1 Tasks • 0h • 🔴 To Do"]:::todo
+    E_1["<b>#EPIC-1: task1-head2</b><br/>1 Tasks • 0h • 🔴 To Do"]:::todo
     Root --> E_1
     E_2["<b>#EPIC-2: New Child</b><br/>0 Tasks • 0h • 🟡 In Progress"]:::inprog
     Root --> E_2
@@ -50,12 +50,12 @@ flowchart LR
 
 ## Nodes & Tasks Registry
 
-<a id="head1"></a>
-🔴 [![#EPIC-1](https://img.shields.io/badge/EPIC-1-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-1") **head1** &nbsp;<sup>[↑](#toc)</sup>
+<a id="task1-head2"></a>
+🔴 [![#EPIC-1](https://img.shields.io/badge/EPIC-1-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-1") **task1-head2** &nbsp;<sup>[↑](#toc)</sup>
 
 _task_
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/red-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-1](https://img.shields.io/badge/TASK-1-3b82f6)](https://github.com/88am/4u4-test/issues/1) **task1**  
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/red-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-1](https://img.shields.io/badge/TASK-1-3b82f6)](https://github.com/88am/4u4-test/issues/1) **task1-head2**  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ _task_  
 
@@ -74,10 +74,10 @@ _task_
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ _🔄 Status reopened in 4u4.us by Project Admin._  
 
 
-<a id="head2"></a>
-🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-6") **head2** - <a href="#_" style="pointer-events:none"><img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23888888" width="4" height="4" style="pointer-events:none" /></a> 12/11/2026 &nbsp;<sup>[↑](#toc)</sup>
+<a id="task3-head2"></a>
+🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-6") **task3-head2** - <a href="#_" style="pointer-events:none"><img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23888888" width="4" height="4" style="pointer-events:none" /></a> 12/11/2026 &nbsp;<sup>[↑](#toc)</sup>
 
-_desc_
+_sampledesc_
 
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/yellow-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-2](https://img.shields.io/badge/TASK-2-3b82f6)](https://github.com/88am/4u4-test/issues/1) **task1-head2** - <a href="#_" style="pointer-events:none"><img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23888888" width="4" height="4" style="pointer-events:none" /></a> 12/17/2026  
 
