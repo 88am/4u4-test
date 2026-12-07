@@ -40,13 +40,13 @@
         "y": 60
       },
       "data": {
-        "label": "head1",
+        "label": "task1-head2",
         "subtitle": "Sub-category",
         "description": "task",
         "cards": [
           {
             "id": "9009ac88-b6c8-4619-84d8-a6eea52224d8",
-            "title": "task1",
+            "title": "task1-head2",
             "description": "task",
             "status": 1,
             "taskKey": "#TASK-1",
@@ -320,13 +320,13 @@
       "id": "node-1796645450077-ltfr1phcs",
       "type": "secondary",
       "position": {
-        "x": 1448,
+        "x": 1419,
         "y": -72
       },
       "data": {
-        "label": "head2",
+        "label": "task3-head2",
         "subtitle": "",
-        "description": "desc",
+        "description": "sampledesc",
         "cards": [
           {
             "id": "a8eaf7e9-28af-4e8e-90fc-9a69de38d6ff",
@@ -589,8 +589,8 @@
         "ticketUrl": "https://github.com/88am/4u4-test/issues/7"
       },
       "measured": {
-        "width": 350,
-        "height": 370
+        "width": 542,
+        "height": 472
       }
     },
     {
@@ -623,8 +623,8 @@
       "id": "node-1796645453122-fg3m38jgw",
       "type": "secondary",
       "position": {
-        "x": 1921,
-        "y": 2
+        "x": 1829,
+        "y": 0
       },
       "data": {
         "label": "test1",
@@ -787,9 +787,9 @@
       "target": "node-1796645451366-imqiq7az7",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-right",
+      "sourceHandle": "source-top",
       "targetHandle": "target-left",
-      "sourcePosition": "right",
+      "sourcePosition": "top",
       "targetPosition": "left"
     },
     {
@@ -799,9 +799,9 @@
       "animated": true,
       "type": "animated",
       "sourceHandle": "source-right",
-      "targetHandle": "target-left",
+      "targetHandle": "target-bottom",
       "sourcePosition": "right",
-      "targetPosition": "left"
+      "targetPosition": "bottom"
     },
     {
       "id": "e-node-1796645451366-imqiq7az7-node-1796645455591-oc9r2echd",
