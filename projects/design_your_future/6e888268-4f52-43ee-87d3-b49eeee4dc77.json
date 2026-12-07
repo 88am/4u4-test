@@ -40,7 +40,7 @@
         "y": 60
       },
       "data": {
-        "label": "task1",
+        "label": "head1",
         "subtitle": "Sub-category",
         "description": "task",
         "cards": [
@@ -62,6 +62,60 @@
                   "createdAt": "2026-12-07T12:15:40Z",
                   "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
                   "type": "comment"
+                },
+                {
+                  "id": "gh-7484454277",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:43Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484456548",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:48Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484460955",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:58Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484463189",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:03Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484464165",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:05Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484491217",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:05:05Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
                 }
               ],
               "assigneeId": "unassigned"
@@ -74,7 +128,6 @@
         "epicKey": "#EPIC-1",
         "status": 1,
         "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0",
-        "ticketUrl": "https://github.com/88am/4u4-test/issues/1",
         "panelData": {
           "what": [],
           "when": "",
@@ -87,10 +140,65 @@
               "createdAt": "2026-12-07T12:15:40Z",
               "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
               "type": "comment"
+            },
+            {
+              "id": "gh-7484454277",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:03:43Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484456548",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:03:48Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484460955",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:03:58Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484463189",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:04:03Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484464165",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:04:05Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484491217",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:05:05Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
             }
           ],
           "assigneeId": "unassigned"
-        }
+        },
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
       },
       "measured": {
         "width": 350,
@@ -216,48 +324,228 @@
         "y": -72
       },
       "data": {
-        "label": "New Item",
+        "label": "head2",
         "subtitle": "",
-        "description": "",
+        "description": "desc",
         "cards": [
           {
             "id": "a8eaf7e9-28af-4e8e-90fc-9a69de38d6ff",
-            "title": "task1",
-            "description": "",
-            "status": 1,
+            "title": "task1-head2",
+            "description": "task",
+            "status": 2,
             "taskKey": "#TASK-2",
             "panelData": {
               "what": [],
-              "when": "",
+              "when": "2026-12-16T23:00:00.000Z",
+              "comments": [
+                {
+                  "id": "gh-7481707335",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T12:15:40Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484454277",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:43Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484456548",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:48Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484460955",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:58Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484463189",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:03Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484464165",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:05Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484491217",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:05:05Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                }
+              ],
               "assigneeId": "unassigned"
             },
-            "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/1",
+            "statusId": "a7c703bf-834f-4815-99cd-4f29175c3c74"
           },
           {
             "id": "f4f98b19-fd24-47f7-bee1-ce2ab8e71912",
-            "title": "task2",
+            "title": "task2-head2",
             "description": "desc",
             "status": 1,
             "taskKey": "#TASK-3",
             "panelData": {
               "what": [],
               "when": "",
+              "comments": [
+                {
+                  "id": "gh-7484452329",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:39Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484453336",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:41Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484454939",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:45Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484457347",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:50Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484458999",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:54Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484460028",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:56Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484461579",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:00Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484465427",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:08Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484466436",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:11Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                }
+              ],
               "assigneeId": "unassigned"
             },
-            "ticketUrl": "https://github.com/88am/4u4-test/issues/3"
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/3",
+            "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0"
           },
           {
             "id": "9c91304f-0388-43be-9323-8de274c6545a",
-            "title": "task3",
-            "description": "desc",
+            "title": "task3-head2",
+            "description": "sampledesc",
             "status": 1,
             "taskKey": "#TASK-4",
             "panelData": {
               "what": [],
               "when": "",
+              "comments": [
+                {
+                  "id": "gh-7484455535",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:46Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484458000",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:03:52Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484462133",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:04:01Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                }
+              ],
               "assigneeId": "unassigned"
             },
-            "ticketUrl": "https://github.com/88am/4u4-test/issues/7"
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/7",
+            "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0"
           }
         ],
         "isCollapsed": false,
@@ -265,9 +553,40 @@
         "panelData": {
           "what": [],
           "when": "2026-12-10T23:00:00.000Z",
+          "comments": [
+            {
+              "id": "gh-7484455535",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:03:46Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484458000",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:03:52Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484462133",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:04:01Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            }
+          ],
           "assigneeId": "unassigned"
         },
-        "status": 1
+        "status": 2,
+        "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0",
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/7"
       },
       "measured": {
         "width": 350,
@@ -308,33 +627,75 @@
         "y": 2
       },
       "data": {
-        "label": "New Item",
+        "label": "test1",
         "subtitle": "",
-        "description": "",
+        "description": "test",
         "cards": [
           {
             "id": "14fad2b7-4dce-4f49-81b2-b716dec02209",
             "title": "test1",
             "description": "test",
-            "status": 1,
+            "status": 2,
             "taskKey": "#TASK-5",
             "panelData": {
               "what": [],
               "when": "",
+              "comments": [
+                {
+                  "id": "gh-7484497322",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:05:19Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                },
+                {
+                  "id": "gh-7484498373",
+                  "userId": "github-88am",
+                  "userName": "@88am (GitHub)",
+                  "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+                  "createdAt": "2026-12-07T14:05:21Z",
+                  "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+                  "type": "comment"
+                }
+              ],
               "assigneeId": "unassigned"
             },
-            "ticketUrl": "https://github.com/88am/4u4-test/issues/8"
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/8",
+            "statusId": "a7c703bf-834f-4815-99cd-4f29175c3c74"
           }
         ],
         "isCollapsed": false,
         "epicKey": "#EPIC-8",
-        "status": 1,
+        "status": 2,
         "statusId": "7a2b58b2-6537-4225-a07a-07de5509e3f7",
         "panelData": {
           "what": [],
           "when": "2026-12-26T23:00:00.000Z",
+          "comments": [
+            {
+              "id": "gh-7484497322",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:05:19Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            },
+            {
+              "id": "gh-7484498373",
+              "userId": "github-88am",
+              "userName": "@88am (GitHub)",
+              "userAvatar": "https://avatars.githubusercontent.com/u/114941604?v=4",
+              "createdAt": "2026-12-07T14:05:21Z",
+              "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
+              "type": "comment"
+            }
+          ],
           "assigneeId": "unassigned"
-        }
+        },
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/8"
       },
       "measured": {
         "width": 350,
@@ -354,7 +715,9 @@
         "description": "",
         "cards": [],
         "isCollapsed": true,
-        "epicKey": "#EPIC-9"
+        "epicKey": "#EPIC-9",
+        "status": 2,
+        "statusId": "a7c703bf-834f-4815-99cd-4f29175c3c74"
       },
       "measured": {
         "width": 350,
