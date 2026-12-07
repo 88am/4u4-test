@@ -1,0 +1,305 @@
+{
+  "nodes": [
+    {
+      "id": "project",
+      "type": "primary",
+      "position": {
+        "x": 280,
+        "y": 270
+      },
+      "data": {
+        "label": "Design your future",
+        "description": "Change the name of the idea or ask Robo Agent to automatically draft the project!",
+        "githubUrl": "https://github.com/4u4-us",
+        "projectKey": "#PRO-1"
+      },
+      "measured": {
+        "width": 596,
+        "height": 141
+      }
+    },
+    {
+      "id": "node-1796645441210-gwy6n4mm3",
+      "type": "secondary",
+      "position": {
+        "x": 990,
+        "y": 60
+      },
+      "data": {
+        "label": "New Child",
+        "subtitle": "Sub-category",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-1"
+      },
+      "measured": {
+        "width": 350,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796645443755-2kidbht0p",
+      "type": "secondary",
+      "position": {
+        "x": 990,
+        "y": 465
+      },
+      "data": {
+        "label": "New Child",
+        "subtitle": "Sub-category",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-2"
+      },
+      "measured": {
+        "width": 350,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796645445663-gb0y6y8mw",
+      "type": "secondary",
+      "position": {
+        "x": 1457,
+        "y": 568
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-3"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645447400-4xpxw85jw",
+      "type": "secondary",
+      "position": {
+        "x": 1280,
+        "y": 820
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-4"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645449080-vl87ds3h2",
+      "type": "secondary",
+      "position": {
+        "x": 1925,
+        "y": 664
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-5"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645450077-ltfr1phcs",
+      "type": "secondary",
+      "position": {
+        "x": 1448,
+        "y": -72
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-6"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645451366-imqiq7az7",
+      "type": "secondary",
+      "position": {
+        "x": 1909,
+        "y": -195
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-7"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645453122-fg3m38jgw",
+      "type": "secondary",
+      "position": {
+        "x": 1921,
+        "y": 2
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-8"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    },
+    {
+      "id": "node-1796645455591-oc9r2echd",
+      "type": "secondary",
+      "position": {
+        "x": 2371,
+        "y": -312
+      },
+      "data": {
+        "label": "New Item",
+        "subtitle": "",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-9"
+      },
+      "measured": {
+        "width": 350,
+        "height": 122
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-project-node-1796645441210-gwy6n4mm3",
+      "source": "project",
+      "target": "node-1796645441210-gwy6n4mm3",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-project-node-1796645443755-2kidbht0p",
+      "source": "project",
+      "target": "node-1796645443755-2kidbht0p",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645443755-2kidbht0p-node-1796645445663-gb0y6y8mw",
+      "source": "node-1796645443755-2kidbht0p",
+      "target": "node-1796645445663-gb0y6y8mw",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645443755-2kidbht0p-node-1796645447400-4xpxw85jw",
+      "source": "node-1796645443755-2kidbht0p",
+      "target": "node-1796645447400-4xpxw85jw",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-bottom",
+      "targetHandle": "target-left",
+      "sourcePosition": "bottom",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645445663-gb0y6y8mw-node-1796645449080-vl87ds3h2",
+      "source": "node-1796645445663-gb0y6y8mw",
+      "target": "node-1796645449080-vl87ds3h2",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645441210-gwy6n4mm3-node-1796645450077-ltfr1phcs",
+      "source": "node-1796645441210-gwy6n4mm3",
+      "target": "node-1796645450077-ltfr1phcs",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645450077-ltfr1phcs-node-1796645451366-imqiq7az7",
+      "source": "node-1796645450077-ltfr1phcs",
+      "target": "node-1796645451366-imqiq7az7",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645450077-ltfr1phcs-node-1796645453122-fg3m38jgw",
+      "source": "node-1796645450077-ltfr1phcs",
+      "target": "node-1796645453122-fg3m38jgw",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-node-1796645451366-imqiq7az7-node-1796645455591-oc9r2echd",
+      "source": "node-1796645451366-imqiq7az7",
+      "target": "node-1796645455591-oc9r2echd",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
+    }
+  ],
+  "ticketCounter": 0,
+  "sprints": []
+}
