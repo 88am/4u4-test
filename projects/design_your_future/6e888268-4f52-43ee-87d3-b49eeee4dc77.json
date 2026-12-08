@@ -197,11 +197,12 @@
             }
           ],
           "assigneeId": "unassigned"
-        }
+        },
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
       },
       "measured": {
         "width": 350,
-        "height": 220
+        "height": 219
       }
     },
     {
@@ -212,11 +213,25 @@
         "y": 465
       },
       "data": {
-        "label": "New Child",
+        "label": "head3",
         "subtitle": "Sub-category",
         "description": "",
-        "cards": [],
-        "isCollapsed": true,
+        "cards": [
+          {
+            "id": "581ae647-c504-428e-8b27-ac236829bc70",
+            "title": "task1-head3",
+            "description": "",
+            "status": 1,
+            "taskKey": "#TASK-6",
+            "panelData": {
+              "what": [],
+              "when": "",
+              "assigneeId": "unassigned"
+            },
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/10"
+          }
+        ],
+        "isCollapsed": false,
         "epicKey": "#EPIC-2",
         "status": 2,
         "statusId": "a7c703bf-834f-4815-99cd-4f29175c3c74",
@@ -229,7 +244,7 @@
       },
       "measured": {
         "width": 350,
-        "height": 142
+        "height": 219
       }
     },
     {
@@ -312,7 +327,7 @@
       },
       "measured": {
         "width": 350,
-        "height": 124
+        "height": 123
       }
     },
     {
@@ -652,7 +667,7 @@
       },
       "measured": {
         "width": 350,
-        "height": 370
+        "height": 365
       }
     },
     {
@@ -761,7 +776,7 @@
       },
       "measured": {
         "width": 350,
-        "height": 202
+        "height": 200
       }
     },
     {
