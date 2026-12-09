@@ -9,7 +9,7 @@
       },
       "data": {
         "label": "Design your future",
-        "description": "Change the name of the idea or ask Robo Agent to automatically draft the project!",
+        "description": "This project offers a structured methodology for individuals to proactively define and strategically plan their personal and professional trajectories. It empowers users with actionable tools and clear guidance, enabling them to visualize success and construct a definitive roadmap towards their desired future.",
         "githubUrl": "https://github.com/4u4-us",
         "projectKey": "#PRO-1",
         "panelData": {
@@ -28,16 +28,16 @@
         }
       },
       "measured": {
-        "width": 596,
-        "height": 141
+        "width": 800,
+        "height": 186
       }
     },
     {
       "id": "node-1796645441210-gwy6n4mm3",
       "type": "secondary",
       "position": {
-        "x": 403,
-        "y": -589
+        "x": 1297,
+        "y": 3
       },
       "data": {
         "label": "task1-head2",
@@ -197,7 +197,8 @@
             }
           ],
           "assigneeId": "unassigned"
-        }
+        },
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
       },
       "measured": {
         "width": 350,
@@ -208,8 +209,8 @@
       "id": "node-1796645443755-2kidbht0p",
       "type": "secondary",
       "position": {
-        "x": 403,
-        "y": 1051
+        "x": 1297,
+        "y": 466
       },
       "data": {
         "label": "New Child",
@@ -250,8 +251,8 @@
       "id": "node-1796645445663-gb0y6y8mw",
       "type": "secondary",
       "position": {
-        "x": 608,
-        "y": 1638
+        "x": 1857,
+        "y": 507
       },
       "data": {
         "label": "New Item",
@@ -279,8 +280,8 @@
       "id": "node-1796645447400-4xpxw85jw",
       "type": "secondary",
       "position": {
-        "x": 198,
-        "y": 1638
+        "x": 1778,
+        "y": 801
       },
       "data": {
         "label": "New Item",
@@ -308,7 +309,7 @@
       "type": "secondary",
       "position": {
         "x": 1215,
-        "y": 225
+        "y": 282
       },
       "data": {
         "label": "New Item",
@@ -333,8 +334,8 @@
       "id": "node-1796645450077-ltfr1phcs",
       "type": "secondary",
       "position": {
-        "x": 403,
-        "y": -1222
+        "x": 1805,
+        "y": -177
       },
       "data": {
         "label": "task2-head2",
@@ -781,8 +782,8 @@
       "id": "node-1796645451366-imqiq7az7",
       "type": "secondary",
       "position": {
-        "x": 198,
-        "y": -1485
+        "x": 2215,
+        "y": -254
       },
       "data": {
         "label": "New Item",
@@ -807,8 +808,8 @@
       "id": "node-1796645453122-fg3m38jgw",
       "type": "secondary",
       "position": {
-        "x": 608,
-        "y": -1524
+        "x": 2238,
+        "y": -72
       },
       "data": {
         "label": "test1",
@@ -890,8 +891,8 @@
       "id": "node-1796645455591-oc9r2echd",
       "type": "secondary",
       "position": {
-        "x": 213,
-        "y": -1774
+        "x": 2440,
+        "y": -436
       },
       "data": {
         "label": "New Item",
@@ -907,6 +908,166 @@
         "width": 350,
         "height": 122
       }
+    },
+    {
+      "id": "node-1796823827740-b36pqfp1u",
+      "type": "secondary",
+      "position": {
+        "x": 443,
+        "y": -528
+      },
+      "data": {
+        "label": "Personal Vision & Purpose Foundation",
+        "subtitle": "Define core values, life purpose, and future aspirations.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-12"
+      },
+      "measured": {
+        "width": 475,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796823832371-2n8iv4itg",
+      "type": "secondary",
+      "position": {
+        "x": -353,
+        "y": 504
+      },
+      "data": {
+        "label": "Current Reality & Baseline Assessment",
+        "subtitle": "Analyze existing skills, resources, and limiting beliefs.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-13"
+      },
+      "measured": {
+        "width": 482,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796823833741-hz3vt5z16",
+      "type": "secondary",
+      "position": {
+        "x": -288,
+        "y": -118
+      },
+      "data": {
+        "label": "Strategic Goal Formulation & Prioritization",
+        "subtitle": "Translate high-level vision into SMART, actionable objectives.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-14"
+      },
+      "measured": {
+        "width": 515,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796823846330-y27rzxlpb",
+      "type": "secondary",
+      "position": {
+        "x": -200,
+        "y": 862
+      },
+      "data": {
+        "label": "Future State Blueprinting & Scenario Mapping",
+        "subtitle": "Envision desired personal and professional trajectories across key life domains.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-15"
+      },
+      "measured": {
+        "width": 600,
+        "height": 162
+      }
+    },
+    {
+      "id": "node-1796823847325-loo83n4ye",
+      "type": "secondary",
+      "position": {
+        "x": 602,
+        "y": 1017
+      },
+      "data": {
+        "label": "Resource & Capability Development Plan",
+        "subtitle": "Identify and acquire necessary skills, knowledge, and support systems.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-16"
+      },
+      "measured": {
+        "width": 581,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796823848029-xtmfnkk8p",
+      "type": "secondary",
+      "position": {
+        "x": 172,
+        "y": 1219
+      },
+      "data": {
+        "label": "Action Roadmapping & Phased Implementation",
+        "subtitle": "Break down strategic goals into detailed milestones, tasks, and timelines.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-17"
+      },
+      "measured": {
+        "width": 592,
+        "height": 142
+      }
+    },
+    {
+      "id": "node-1796823885865-33b0dk16t",
+      "type": "secondary",
+      "position": {
+        "x": 960,
+        "y": -298
+      },
+      "data": {
+        "label": "Mindset Mastery & Resilience Building",
+        "subtitle": "Cultivate empowering beliefs, emotional fortitude, and sustained motivation.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-18"
+      },
+      "measured": {
+        "width": 600,
+        "height": 162
+      }
+    },
+    {
+      "id": "node-1796823914988-2yyxmhjfv",
+      "type": "secondary",
+      "position": {
+        "x": 960,
+        "y": 795
+      },
+      "data": {
+        "label": "Feedback Loops & Adaptive Strategy",
+        "subtitle": "Establish mechanisms for progress tracking, evaluation, and iterative plan adjustments.",
+        "description": "",
+        "cards": [],
+        "isCollapsed": true,
+        "epicKey": "#EPIC-20"
+      },
+      "measured": {
+        "width": 600,
+        "height": 162
+      }
     }
   ],
   "edges": [
@@ -916,10 +1077,10 @@
       "target": "node-1796645441210-gwy6n4mm3",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-top",
-      "targetHandle": "target-bottom",
-      "sourcePosition": "top",
-      "targetPosition": "bottom"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-project-node-1796645443755-2kidbht0p",
@@ -927,10 +1088,10 @@
       "target": "node-1796645443755-2kidbht0p",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-bottom",
-      "targetHandle": "target-top",
-      "sourcePosition": "bottom",
-      "targetPosition": "top"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-node-1796645443755-2kidbht0p-node-1796645445663-gb0y6y8mw",
@@ -938,10 +1099,10 @@
       "target": "node-1796645445663-gb0y6y8mw",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-bottom",
-      "targetHandle": "target-top",
-      "sourcePosition": "bottom",
-      "targetPosition": "top"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-node-1796645443755-2kidbht0p-node-1796645447400-4xpxw85jw",
@@ -949,10 +1110,10 @@
       "target": "node-1796645447400-4xpxw85jw",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-bottom",
-      "targetHandle": "target-top",
-      "sourcePosition": "bottom",
-      "targetPosition": "top"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-node-1796645441210-gwy6n4mm3-node-1796645450077-ltfr1phcs",
@@ -960,10 +1121,10 @@
       "target": "node-1796645450077-ltfr1phcs",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-top",
-      "targetHandle": "target-bottom",
-      "sourcePosition": "top",
-      "targetPosition": "bottom"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-node-1796645450077-ltfr1phcs-node-1796645451366-imqiq7az7",
@@ -971,10 +1132,10 @@
       "target": "node-1796645451366-imqiq7az7",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-top",
-      "targetHandle": "target-right",
-      "sourcePosition": "top",
-      "targetPosition": "right"
+      "sourceHandle": "source-right",
+      "targetHandle": "target-left",
+      "sourcePosition": "right",
+      "targetPosition": "left"
     },
     {
       "id": "e-node-1796645450077-ltfr1phcs-node-1796645453122-fg3m38jgw",
@@ -982,9 +1143,9 @@
       "target": "node-1796645453122-fg3m38jgw",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-top",
+      "sourceHandle": "source-right",
       "targetHandle": "target-left",
-      "sourcePosition": "top",
+      "sourcePosition": "right",
       "targetPosition": "left"
     },
     {
@@ -994,11 +1155,107 @@
       "animated": true,
       "type": "animated",
       "sourceHandle": "source-top",
+      "targetHandle": "target-left",
+      "sourcePosition": "top",
+      "targetPosition": "left"
+    },
+    {
+      "id": "e-project-node-1796823827740-b36pqfp1u",
+      "source": "project",
+      "target": "node-1796823827740-b36pqfp1u",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-top",
       "targetHandle": "target-bottom",
       "sourcePosition": "top",
       "targetPosition": "bottom"
+    },
+    {
+      "id": "e-project-node-1796823832371-2n8iv4itg",
+      "source": "project",
+      "target": "node-1796823832371-2n8iv4itg",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-left",
+      "targetHandle": "target-right",
+      "sourcePosition": "left",
+      "targetPosition": "right"
+    },
+    {
+      "id": "e-project-node-1796823833741-hz3vt5z16",
+      "source": "project",
+      "target": "node-1796823833741-hz3vt5z16",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-left",
+      "targetHandle": "target-right",
+      "sourcePosition": "left",
+      "targetPosition": "right"
+    },
+    {
+      "id": "e-project-node-1796823846330-y27rzxlpb",
+      "source": "project",
+      "target": "node-1796823846330-y27rzxlpb",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-left",
+      "targetHandle": "target-top",
+      "sourcePosition": "left",
+      "targetPosition": "top"
+    },
+    {
+      "id": "e-project-node-1796823847325-loo83n4ye",
+      "source": "project",
+      "target": "node-1796823847325-loo83n4ye",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-bottom",
+      "targetHandle": "target-top",
+      "sourcePosition": "bottom",
+      "targetPosition": "top"
+    },
+    {
+      "id": "e-project-node-1796823848029-xtmfnkk8p",
+      "source": "project",
+      "target": "node-1796823848029-xtmfnkk8p",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-bottom",
+      "targetHandle": "target-top",
+      "sourcePosition": "bottom",
+      "targetPosition": "top"
+    },
+    {
+      "id": "e-project-node-1796823885865-33b0dk16t",
+      "source": "project",
+      "target": "node-1796823885865-33b0dk16t",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-bottom",
+      "sourcePosition": "right",
+      "targetPosition": "bottom"
+    },
+    {
+      "id": "e-project-node-1796823914988-2yyxmhjfv",
+      "source": "project",
+      "target": "node-1796823914988-2yyxmhjfv",
+      "animated": true,
+      "type": "animated",
+      "sourceHandle": "source-right",
+      "targetHandle": "target-top",
+      "sourcePosition": "right",
+      "targetPosition": "top"
     }
   ],
   "ticketCounter": 0,
-  "sprints": []
+  "sprints": [
+    {
+      "id": "sprint-1796823648600",
+      "name": "Sprint 1",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-23",
+      "status": "PLANNED"
+    }
+  ]
 }
