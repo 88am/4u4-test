@@ -9,7 +9,7 @@
       },
       "data": {
         "label": "Design your future",
-        "description": "This project offers a structured methodology for individuals to proactively define and strategically plan their personal and professional trajectories. It empowers users with actionable tools and clear guidance, enabling them to visualize success and construct a definitive roadmap towards their desired future.",
+        "description": "Change the name of the idea or ask Robo Agent to automatically draft the project!",
         "githubUrl": "https://github.com/4u4-us",
         "projectKey": "#PRO-1",
         "panelData": {
@@ -28,8 +28,8 @@
         }
       },
       "measured": {
-        "width": 800,
-        "height": 186
+        "width": 596,
+        "height": 141
       }
     },
     {
@@ -37,7 +37,7 @@
       "type": "secondary",
       "position": {
         "x": 1297,
-        "y": 3
+        "y": 22
       },
       "data": {
         "label": "task1-head2",
@@ -116,12 +116,22 @@
                   "createdAt": "2026-12-07T14:05:05Z",
                   "content": "<p class=\"leading-relaxed mb-2 last:mb-0\">🔄 <strong>Status reopened in <a href=\"https://4u4.us\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-medium hover:opacity-80\">4u4.us</a></strong> by Project Admin.</p>",
                   "type": "comment"
+                },
+                {
+                  "id": "tix-1796825300465-a1pn02r",
+                  "userId": "user_3MsL1oEWsH6iLBBMXIoQr4qgcNq",
+                  "userName": "Paweł Kaplinski",
+                  "userAvatar": "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2ltYWdlcy5jbGVyay5kZXYvb2F1dGhfZ29vZ2xlL2ltZ18zTXNMMW5ObHZTemRBRmZPM2NKZ1VzU2hVVWkifQ",
+                  "createdAt": "2026-12-09T14:08:20.465Z",
+                  "content": "<strong>#TIX-1</strong>: <p>change something</p>",
+                  "type": "ticket"
                 }
               ],
               "assigneeId": "unassigned"
             },
-            "ticketUrl": "https://github.com/88am/4u4-test/issues/1",
-            "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0"
+            "ticketUrl": "https://github.com/88am/4u4-test/issues/11",
+            "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0",
+            "ticketKey": "#TIX-1"
           }
         ],
         "isCollapsed": false,
@@ -198,7 +208,7 @@
           ],
           "assigneeId": "unassigned"
         },
-        "ticketUrl": "https://github.com/88am/4u4-test/issues/1"
+        "sprintId": "sprint-1796823648600"
       },
       "measured": {
         "width": 350,
@@ -210,7 +220,7 @@
       "type": "secondary",
       "position": {
         "x": 1297,
-        "y": 466
+        "y": 484
       },
       "data": {
         "label": "New Child",
@@ -309,7 +319,7 @@
       "type": "secondary",
       "position": {
         "x": 1215,
-        "y": 282
+        "y": 301
       },
       "data": {
         "label": "New Item",
@@ -593,7 +603,7 @@
         "epicKey": "#EPIC-6",
         "panelData": {
           "what": [],
-          "when": "2026-12-10T23:00:00.000Z",
+          "when": "2028-07-12T22:00:00.000Z",
           "comments": [
             {
               "id": "gh-7484455535",
@@ -771,7 +781,8 @@
         },
         "status": 2,
         "statusId": "bbd35a8f-0679-4d10-921a-75c897cc42f0",
-        "ticketUrl": "https://github.com/88am/4u4-test/issues/3"
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/3",
+        "sprintId": "sprint-1796823648600"
       },
       "measured": {
         "width": 350,
@@ -880,7 +891,8 @@
           ],
           "assigneeId": "unassigned"
         },
-        "ticketUrl": "https://github.com/88am/4u4-test/issues/8"
+        "ticketUrl": "https://github.com/88am/4u4-test/issues/8",
+        "sprintId": "sprint-1796823648600"
       },
       "measured": {
         "width": 350,
@@ -1209,9 +1221,9 @@
       "target": "node-1796823847325-loo83n4ye",
       "animated": true,
       "type": "animated",
-      "sourceHandle": "source-bottom",
+      "sourceHandle": "source-right",
       "targetHandle": "target-top",
-      "sourcePosition": "bottom",
+      "sourcePosition": "right",
       "targetPosition": "top"
     },
     {
@@ -1232,9 +1244,9 @@
       "animated": true,
       "type": "animated",
       "sourceHandle": "source-right",
-      "targetHandle": "target-bottom",
+      "targetHandle": "target-left",
       "sourcePosition": "right",
-      "targetPosition": "bottom"
+      "targetPosition": "left"
     },
     {
       "id": "e-project-node-1796823914988-2yyxmhjfv",
@@ -1243,12 +1255,12 @@
       "animated": true,
       "type": "animated",
       "sourceHandle": "source-right",
-      "targetHandle": "target-top",
+      "targetHandle": "target-left",
       "sourcePosition": "right",
-      "targetPosition": "top"
+      "targetPosition": "left"
     }
   ],
-  "ticketCounter": 0,
+  "ticketCounter": 1,
   "sprints": [
     {
       "id": "sprint-1796823648600",
