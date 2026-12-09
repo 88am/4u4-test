@@ -1,8 +1,8 @@
 # [![#PRO-1](https://img.shields.io/badge/PRO-1-8b5cf6)](#_) Design your future
 
-_This project offers a structured methodology for individuals to proactively define and strategically plan their personal and professional trajectories. It empowers users with actionable tools and clear guidance, enabling them to visualize success and construct a definitive roadmap towards their desired future._
+_Change the name of the idea or ask Robo Agent to automatically draft the project!_
 
-**Date:** December 9, 2026 14:47
+**Date:** December 9, 2026 15:11
 
 <a id="toc"></a>
 ## Table of Contents
@@ -88,9 +88,11 @@ flowchart LR
 
 _task_
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/red-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-1](https://img.shields.io/badge/TASK-1-3b82f6)](https://github.com/88am/4u4-test/issues/1) **task1-head2**  
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://api.iconify.design/twemoji/red-circle.svg" width="8" height="8" style="vertical-align: middle; margin-right: 4px;" /> [![#TASK-1](https://img.shields.io/badge/TASK-1-3b82f6)](https://github.com/88am/4u4-test/issues/11) **task1-head2**  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ _task_  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![#TIX-1](https://img.shields.io/badge/TIX-1-ef4444)](https://github.com/88am/4u4-test/issues/11): _change something_  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↳ _🔄 Status reopened in 4u4.us by Project Admin._  
 
@@ -108,7 +110,7 @@ _task_
 
 
 <a id="task2-head2"></a>
-🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-6") **task2-head2** - <a href="#_" style="pointer-events:none"><img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23888888" width="4" height="4" style="pointer-events:none" /></a> 12/11/2026 &nbsp;<sup>[↑](#toc)</sup>
+🟡 [![#EPIC-6](https://img.shields.io/badge/EPIC-6-8b5cf6)](https://github.com/88am/4u4-test/issues?q=is%3Aissue+"%23EPIC-6") **task2-head2** - <a href="#_" style="pointer-events:none"><img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23888888" width="4" height="4" style="pointer-events:none" /></a> 7/13/2028 &nbsp;<sup>[↑](#toc)</sup>
 
 _desc_
 
